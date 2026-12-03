@@ -1,7 +1,6 @@
 <?php
 
 use App\Models\Course;
-use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Route;
 
 // Route::view('/', 'welcome')->name('home');
@@ -12,8 +11,6 @@ use Illuminate\Support\Facades\Route;
 
 // require __DIR__.'/settings.php';
 
-
-
 Route::get('/', function () {
     return view('welcome');
 });
@@ -23,10 +20,10 @@ Route::get('/home', function () {
 });
 
 Route::get('/dashboard', function () {
-    return view('dashboard', ['title' => 'Hello' ,'posts' => Course::all()]);
+    return view('dashboard', ['title' => 'Hello', 'posts' => Course::all()]);
 });
 
-Route::get('/schedule/{slug}', function($slug) {
+Route::get('/schedule/{slug}', function ($slug) {
 
     $course = Course::find($slug);
 
@@ -40,6 +37,3 @@ Route::get('/schedule', function () {
 Route::get('/tasks', function () {
     return view('tasks', ['title' => 'Organize Your Tasks']);
 });
-
-
-
