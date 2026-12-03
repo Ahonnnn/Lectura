@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@config "../../tailwind.config.js";
 @import '../../vendor/livewire/flux/dist/flux.css';
 
 @source '../views';

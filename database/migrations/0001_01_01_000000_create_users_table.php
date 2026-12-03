@@ -17,6 +17,12 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+            $table->string('google_id')->nullable()->unique();
+            $table->string('avatar')->nullable();
+            $table->string('phone_number')->nullable();
+            $table->string('timezone')->default('Asia/Makassar');
+            $table->string('major')->nullable();
+            $table->integer('Semester')->nullable();
             $table->rememberToken();
             $table->timestamps();
         });
