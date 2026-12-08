@@ -23,9 +23,9 @@ Route::get('/dashboard', function () {
     return view('dashboard', ['title' => 'Hello', 'posts' => Course::all()]);
 });
 
-Route::get('/schedule/{slug}', function ($slug) {
+Route::get('/schedule/{course:slug}', function (Course $course) {
 
-    $course = Course::find($slug);
+    // $course = Course::find($id);
 
     return view('schedule_single', ['title' => 'Single Post', 'post' => $course]);
 });

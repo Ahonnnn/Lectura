@@ -16,6 +16,7 @@ return new class extends Migration
             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
             $table->string('code'); // IF-301
             $table->string('title'); // UI/UX Design Class
+            $table->string('slug'); // UI/UX Design Class
             $table->string('lecturer'); // Dr. Rina Kusuma
             $table->string('room'); // Room H2.4, Gedung B
             $table->string('day_of_week'); // Mon, Tue, Wed, Thu, Fri, Sat, Sun

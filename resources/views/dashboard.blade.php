@@ -8,7 +8,7 @@
             <span class="font-label text-label-sm whitespace-nowrap shrink-0">{{ $post ['classcode'] }}</span>
             <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/25 text-on-primary font-label text-label-sm tabular-nums whitespace-nowrap">
                 <i data-lucide="clock" class="w-3.5 h-3.5 stroke-[1.5]"></i>
-                {{ $post['time'] }}
+                {{ $post['start_time'] }} - {{ $post['end_time'] }}
             </span>
             </div>
             <h2 class="font-title text-title-md">{{ $post ['title'] }}</h2>
@@ -21,7 +21,7 @@
             </div>
             <div class="flex items-center gap-2">
             <i data-lucide="user" class="w-4 h-4 stroke-[1.5] shrink-0"></i>
-            <p class="font-body text-body-sm">{{ $post ['dosen'] }}</p>
+            <p class="font-body text-body-sm">{{ $post ['lecturer'] }}</p>
             </div>
         </div>
 
